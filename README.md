@@ -1,4 +1,4 @@
-# Eventrian
+# Eventrian.Legacy
 
 [![Build and Test](https://github.com/KenHSo/Eventrian/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/KenHSo/Eventrian/actions/workflows/build-and-test.yml)
 
@@ -9,7 +9,7 @@ Implements short-lived access tokens, refresh tokens, and token rotation using A
 ---
 
 ## Purpose
-Eventrian was created as a personal learning project to gain hands-on experience with building and testing secure authentication systems in ASP.NET Core.  
+Eventrian.Legacy was created as a personal learning project to gain hands-on experience with building and testing secure authentication systems in ASP.NET Core.  
 While originally intended as a full event management platform, the focus shifted entirely to implementing and hardening the authentication subsystem.
 
 ---
@@ -33,7 +33,7 @@ While originally intended as a full event management platform, the focus shifted
 ---
 
 ## Learning Focus
-Through Eventrian, I explored:
+Through Eventrian.Legacy, I explored:
 - Implementing secure authentication and token lifecycle management in .NET  
 - Integrating Identity and refresh token rotation  
 - Managing user sessions across multiple browser tabs  
